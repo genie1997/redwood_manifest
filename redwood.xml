@@ -7,7 +7,7 @@
     <project path="device/xiaomi/redwood"
              name="redwood_device"
              remote="genie"
-             revision="8ce39f1b7c24c5e2c8e940b825c36662a9e26177"
+             revision="f2a2a1a3254637fd73267d3e89a9b70c523a15d6"
              clone-depth="1" />
 
     <project path="vendor/xiaomi/redwood"
