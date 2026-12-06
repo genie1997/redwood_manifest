@@ -7,25 +7,25 @@
     <project path="device/xiaomi/redwood"
              name="redwood_device"
              remote="genie"
-             revision="f2a2a1a3254637fd73267d3e89a9b70c523a15d6"
+             revision="fa13108ced8cd85d88d8a150602bc911b0e7fab4"
              clone-depth="1" />
 
     <project path="vendor/xiaomi/redwood"
              name="redwood_vendor"
              remote="genie"
-             revision="407b2bd65787a40a02461c3fac992b4ce4ce4cef"
+             revision="316c027130c7b54face605dbfdd6a190efdb2f2f"
              clone-depth="1" />
 
     <project path="device/xiaomi/redwood-kernel"
              name="redwood_device-kernel"
              remote="genie"
-             revision="5a26070ee78315df65135630d2a43d4f54296180"
+             revision="56746b90eb234c04cf922c4b2f1354d782104dea"
              clone-depth="1" />
 
     <project path="vendor/xiaomi/redwood-miuicamera"
              name="redwood_miuicamera"
              remote="genie"
-             revision="d1df4fbbd947d8677d92d2bdbf9b56474f329254"
+             revision="3f75d5e2d8ecddd7928fed96f6160a843b569987"
              clone-depth="1" />
 
     <project path="hardware/dolby"
@@ -37,7 +37,7 @@
     <project path="hardware/xiaomi"
              name="redwood_hardware_xiaomi"
              remote="genie"
-             revision="cb76f9b354ddc8ab1bc590ad3316636ed9da193b"
+             revision="b0b64dc6f0da904c5cc6aaa809204478b1f4e3da"
              clone-depth="1" />
 
     <remove-project name="packages_apps_GameSpace" />
